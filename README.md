@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/header/surface.svg?title=Lenghak%20Hok&amp;subtitle=Rust%20%C2%B7%20TypeScript%20%C2%B7%20Go%20%E2%80%94%20building%20Winc%2C%20charmed.ico%20%26%20tools&amp;mode=dark&amp;logo=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F125646707%3Fs%3D160%26v%3D4" width="100%" />
-  <img alt="Lenghak Hok — Rust · TypeScript · Go — building Winc, charmed.ico & tools" src="https://shieldcn.dev/header/surface.svg?title=Lenghak%20Hok&amp;subtitle=Rust%20%C2%B7%20TypeScript%20%C2%B7%20Go%20%E2%80%94%20building%20Winc%2C%20charmed.ico%20%26%20tools&amp;mode=light&amp;logo=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F125646707%3Fs%3D160%26v%3D4" width="100%" />
-</picture>
+<img src="https://www.gitskins.com/api/section/hero?username=Lenghak&amp;theme=github-dark&amp;style=aura" alt="GitSkins animated profile hero for Lenghak" width="100%" />
 
 <!-- Badgely.dev — soft profile chips -->
 ![Location: Cambodia](https://badgely.dev/badge/location-Cambodia-emerald?style=soft&icon=location&theme=auto)
@@ -31,12 +28,7 @@
 ## GitHub activity
 
 <p align="center">
-  <a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=125646707" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=125646707&amp;image_size=auto&amp;color_scheme=dark" width="100%" height="auto" />
-      <img alt="Dashboard stats of @Lenghak" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=125646707&amp;image_size=auto&amp;color_scheme=light" width="100%" height="auto" />
-    </picture>
-  </a>
+  <img src="https://www.gitskins.com/api/section/stats?username=Lenghak&amp;theme=github-dark&amp;style=aura" alt="GitSkins profile stats for Lenghak" width="100%" />
 </p>
 
 <p align="center">
